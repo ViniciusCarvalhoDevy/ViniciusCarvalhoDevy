@@ -4,15 +4,11 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/vinicius-carvalho-050129258/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
-
 ---
-
 ## 👨‍💻 Sobre mim
 
-Desenvolvedor e Analista de TI com foco em **DevOps**: implanto pipelines de **CI com GitHub Actions**, containerizo aplicações com **Docker** e administro ambientes **Linux**. Cursando Engenharia de Software e formação em Cibersegurança.
-
+Desenvolvedor e Analista de TI com foco em **DevOps**: implanto pipelines de **CI com GitHub Actions**, containerizo aplicações com **Docker** e administro ambientes **Linux**. Cursando Engenharia de Software 7 semestre e cursos em Cibersegurança pela DIO.
 ---
-
 ## 🧰 Stack
 
 **DevOps & Infra**
@@ -33,19 +29,14 @@ Desenvolvedor e Analista de TI com foco em **DevOps**: implanto pipelines de **C
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 **Bancos de dados**
-
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-
 **Atividade pública no GitHub**
-
 <p>
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ViniciusCarvalhoDevy&show_icons=true&hide_border=true" alt="GitHub stats">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniciusCarvalhoDevy&layout=compact&hide_border=true" alt="Top languages">
 </p>
-
----
 
 ## 📌 Projetos em destaque
 
