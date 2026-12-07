@@ -5,13 +5,9 @@
   <a href="https://www.linkedin.com/in/vinicius-carvalho-050129258/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
----
-
 ## 👨‍💻 Sobre mim
 
-Desenvolvedor e Analista de TI com foco em **DevOps**: implanto pipelines de **CI com GitHub Actions**, containerizo aplicações com **Docker** e administro ambientes **Linux**. Cursando Engenharia de Software 7 Semestre e cusos voltados a Cibersegurança.
-
----
+Desenvolvedor e Analista de TI com foco em **DevOps**: implanto pipelines de **CI com GitHub Actions**, containerizo aplicações com **Docker** e administro ambientes **Linux**. Cursando Engenharia de Software 7 Semestre e cursos em Cibersegurança.
 
 ## 🧰 Stack
 
@@ -37,25 +33,21 @@ Desenvolvedor e Analista de TI com foco em **DevOps**: implanto pipelines de **C
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Atividade pública no GitHub**
+**Atividade no GitHub** *(gerada automaticamente via GitHub Actions)*
 
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ViniciusCarvalhoDevy&show_icons=true&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniciusCarvalhoDevy&layout=compact&hide_border=true" alt="Top languages">
+<p align="center">
+  <img height="170" src="./profile-summary-card-output/github/3-stats.svg" alt="GitHub stats">
+  <img height="170" src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Linguagens mais usadas">
 </p>
-
----
 
 ## 📌 Projetos em destaque
 
 | Projeto | Stack |
 |---|---|
-| [**registtercall**](https://github.com/ViniciusCarvalhoDevy/registtercall) — registro de chamados/demandas com workflow de CI | Python, Django, GitHub Actions |
-| [**Api-Controll-Agend**](https://github.com/ViniciusCarvalhoDevy/Api-Controll-Agend) — API de controle de agendamentos | Java, Spring |
+| [**registtercall**](https://github.com/ViniciusCarvalhoDevy/registtercall) — registro de chamados/demandas | Python, Django |
+| [**Api-Controll-Agend**](https://github.com/ViniciusCarvalhoDevy/Api-Controll-Agend) — API de controle de agendamentos | Python, Flask |
 | [**Api-Rest-Spring-Scheduling**](https://github.com/ViniciusCarvalhoDevy/Api-Rest-Spring-Scheduling) — API REST de agendamento | Java, Spring Boot |
-| [**proway-computers**](https://github.com/ViniciusCarvalhoDevy/proway-computers) — aplicação web de e-commerce de computadores | Web |
-
----
+| [**proway-computers**](https://github.com/ViniciusCarvalhoDevy/proway-computers) — aplicação web de e-commerce de computadores | Web, Angular | 
 
 ## 📫 Contato
 
