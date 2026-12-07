@@ -33,13 +33,6 @@ Desenvolvedor e Analista de TI com foco em **DevOps**: implanto pipelines de **C
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Atividade no GitHub** *(gerada automaticamente via GitHub Actions)*
-
-<p align="center">
-  <img height="170" src="./profile-summary-card-output/github/3-stats.svg" alt="GitHub stats">
-  <img height="170" src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Linguagens mais usadas">
-</p>
-
 ## 📌 Projetos em destaque
 
 | Projeto | Stack |
