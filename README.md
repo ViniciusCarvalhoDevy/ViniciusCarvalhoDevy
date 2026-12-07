@@ -1,5 +1,5 @@
 <h1 align="center">Vinicius Carvalho</h1>
-<h3 align="center">DevOps | Python & Java Developer | CI/CD • Docker • Linux</h3>
+<h3 align="center">Software Developer | Python (Django, Pytest) & Java (Spring MVC) | Desenvolvimento de Sistemas | Analista de TI</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vinicius-carvalho-050129258/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
